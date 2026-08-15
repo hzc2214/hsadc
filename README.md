@@ -12,4 +12,3 @@ Linux 字符设备驱动：hrtimer 定时采样 → 中断上下半部(tasklet) 
 - 100kHz 逐样本交付：read 占单核 58% CPU，mmap 仅 1.2%
 - 200 万样本/秒：read 丢帧约 37%，mmap 零丢帧
 - 800 万样本/秒压测：read 打满单核，mmap 吞吐约 6 倍且几乎不丢
-在 test 分支加的一行
